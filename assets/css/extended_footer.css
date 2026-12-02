@@ -1,0 +1,25 @@
+
+.web-button-link {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.web-button-link + .web-button-link {
+    margin-left: 6px;
+}
+
+.web-button {
+    width: 176px;
+    height: 62px;
+    image-rendering: pixelated;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    margin: 0;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.web-button:hover {
+    scale: 1.1;
+}

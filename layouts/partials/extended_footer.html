@@ -2,3 +2,20 @@
 To add an extended footer section, please create
 `layouts/partials/extended_footer.html` in your Hugo directory.
 -->
+<hr>
+
+
+<div class="centered">
+    <h3 class="centered">Cool sites to check out!<h3>
+
+    <!-- WQON Button -->
+    {{ partial "web_button" (dict
+        "linkToBtn" "https://wqon.art/assets/buttons/wqon-art.gif"
+        "linkToOpen" "https://wqon.art/"
+    ) }}
+    <!-- SeeOne Button -->
+    {{ partial "web_button" (dict
+        "linkToBtn" "https://seeone.neocities.org/Button.gif"
+        "linkToOpen" "https://seeone.neocities.org/"
+    ) }}
+</div>
