@@ -1,6 +1,7 @@
 .centered {
   width: fit-content;
   margin-inline: auto;
+  text-align: center;
 }
 
 .back-to-top {
@@ -59,6 +60,20 @@ form {
     resize: vertical;
     max-height: 60rem;
     min-height: 5rem;
+  }
+}
+
+@media (max-width: 684px) {
+  form .form-section {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  form .form-section input {
+    margin-left: 0;
+    width: 100%;
   }
 }
 

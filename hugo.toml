@@ -84,7 +84,7 @@ copyright = "Created by Sas"
     weight = 10
 
     [languages.en.params]
-      subtitle = "A simple, retro theme for Hugo"
+      subtitle = "A blog about games and other stuff."
       owner = "Sas"
       keywords = ""
       copyright = ""
@@ -134,7 +134,7 @@ copyright = "Created by Sas"
     weight = 10
 
     [languages.bg.params]
-      subtitle = "A simple, retro theme for Hugo"
+      subtitle = "A blog about games and other stuff."
       owner = "Сас"
       keywords = ""
       copyright = ""

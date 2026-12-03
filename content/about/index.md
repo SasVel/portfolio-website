@@ -9,4 +9,5 @@ layout = "about"
  - An excessive use of [Font Awesome Icons](https://fontawesome.com/)
  - [Hugo static site generator](https://gohugo.io/)
  - [Terminal theme](https://github.com/panr/hugo-theme-terminal) by Panr
+ - Subdomain is provided by [OpenDomains](https://open-domains.com/)
  - Some pictures from [Pixabay](https://pixabay.com/)
