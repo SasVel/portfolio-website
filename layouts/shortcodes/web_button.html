@@ -1,7 +1,7 @@
 {{ with .Params.linkToOpen }}
   <a class="web-button-link" href="{{ . | absURL }}" target="_blank" rel="noopener noreferrer">
-    <img class="web-button" src="{{ $.Params.linkToBtn | absURL }}" alt="Web button">
+    <img class="web-button" src="{{ $.Params.linkToBtn | absURL }}" alt="{{ .Params.alt }}">
   </a>
 {{ else }}
-  <img class="web-button" src="{{ $.Params.linkToBtn | absURL }}" alt="Web button">
+  <img class="web-button" src="{{ $.Params.linkToBtn | absURL }}" alt="{{ .Params.alt }}">
 {{ end }}

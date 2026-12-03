@@ -1,0 +1,21 @@
+{{ $isntDefault := not (or (eq (trim $.Site.Params.contentTypeName " ") "posts") (eq (trim $.Site.Params.contentTypeName " ") "")) }}
+{{ $contentTypeName := cond $isntDefault (string $.Site.Params.contentTypeName) "posts" }}
+{{ $luckyPages := where .Site.RegularPages "Type" $contentTypeName }}
+{{ $urls := slice }}
+{{ range $luckyPages }}{{ $urls = $urls | append .RelPermalink }}{{ end }}
+
+{{ range first 1 $luckyPages }}
+    <a class="centered" href="{{ .RelPermalink }}" data-pages="{{ $urls | jsonify }}" onclick="return lucky(this)"><h3>I'm Feeling Lucky!</h3></a>
+{{ end }}
+
+<script>
+function lucky(el) {
+    var pages = JSON.parse(el.dataset.pages);
+    if (!pages.length) return false;
+    var idx = Math.floor(Math.random() * pages.length)
+    var url = pages[idx];
+    console.log(url);
+    window.location.href = url;
+    return false;
+}
+</script>
