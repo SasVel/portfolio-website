@@ -80,3 +80,11 @@ form {
 ul {
   list-style:square;
 }
+
+.feeling-lucky {
+  text-decoration: none;
+}
+
+.feeling-lucky h2:hover {
+  color: var(--secondary);
+}

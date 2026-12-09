@@ -4,13 +4,9 @@
     vertical-align: middle;
 }
 
-.web-button-link + .web-button-link {
-    margin-left: 6px;
-}
-
 .web-button {
-    width: 176px;
-    height: 62px;
+    width: 88px;
+    height: 31px;
     image-rendering: pixelated;
     border: none;
     border-radius: 0;

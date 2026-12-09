@@ -11,3 +11,4 @@ layout = "about"
  - [Terminal theme](https://github.com/panr/hugo-theme-terminal) by Panr
  - Subdomain is provided by [OpenDomains](https://open-domains.com/)
  - Some pictures from [Pixabay](https://pixabay.com/)
+ - ["Human Made" icon](https://chequered.ink/human-made-no-ai-logos/?utm_source=bluesky&utm_medium=jetpack_social) by Daniel J. Menezes

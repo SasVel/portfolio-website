@@ -20,6 +20,9 @@
   white-space: nowrap;
   font-size: large;
 }
+.navigation-menu__inner li a:hover{
+  color: var(--secondary);
+}
 
 .navigation-menu__inner > li:not(:last-of-type) {
   margin-right: 20px;

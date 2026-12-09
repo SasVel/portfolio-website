@@ -64,11 +64,19 @@
   text-decoration: none;
 }
 
+.post-title a:hover {
+  color: var(--secondary)
+}
+
 .post-tags {
   display: block;
   margin-bottom: 20px;
   font-size: inherit;
   color: var(--accent);
+}
+
+.post-tags a:hover {
+  color: var(--secondary)
 }
 
 .table-of-contents {

@@ -5,7 +5,7 @@ theme = 'terminal'
 defaultContentLanguage = 'en'
 pagination.pagerSize = 4
 
-copyright = "Created by Sas"
+copyright = "Created by SasVel :: Kinematic Design"
 
 [params]
 

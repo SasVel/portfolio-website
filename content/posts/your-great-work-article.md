@@ -17,6 +17,9 @@ readingTime = true
 
 The Great Work is a term from Alchemy and Hermeticism, referring to a singular ultimate work of the practitioner. Their *Magnum Opus*. The work that defines them and drives them to discover the hidden secrets of the universe.
 
+![Philosopher's Stone](/img/great_work/Squared_Circle.png)
+*By Radlrb33 - Own work, Public Domain*
+
 We use the same mentality for our own creative works, striving for this ultimate goal, trying to be the very best.
 
 But the rest of this philosophy seems to be missing in modern interpretations. Prevalent in spiritual alchemy is the idea that the work you do morphs you as much as you morph it. Throughout your journey of self-improvement, you will acquire all the answers. But knowledge comes at a cost.
@@ -28,6 +31,9 @@ You are an ingredient of the process, as much as the pencil and paper. You are a
 The saga of Odin and the runes is a story about self sacrifice in order to achieve cosmic insight. Of course, read between the lines and don’t interpret any mythology as literal (you know who you are). I’ll summarize it, so we are on the same page -
 
 Odin sacrificed himself to himself by hanging off the world tree (also the center of the world in Norse mythology) for 9 days, stabbed with his own spear. Through this offering, he acquired the knowledge of the runes.
+
+![Yggrasil](/img/great_work/Yggdrasil_by_Frolich.jpg)
+*Yggdrasil (1895) by Lorenz Frølich*
 
 *Don’t hang yourself for esoteric teachings, nor magical alphabets, it won’t work.*
 
@@ -56,5 +62,7 @@ There is no shame in exploring different activities, as they give me skills/know
 _The “correct” term is “maker”. Nothing else._
 
 Being a creator is a lifelong journey and you should treat yourself as your Great Work because your mind is the only collection of everything you have made, experienced and thought. Don’t waste yourself in the process, like I started to (and reverting the damage done).
+
+This website mostly exists because of these thoughts.
 
 > Treat yourself with dignity, drink water, take breaks, live to fight for your dreams another day. Experience the world in it’s entirety and you will be rewarded for the sacrifice.

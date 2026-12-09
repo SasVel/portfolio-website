@@ -63,6 +63,10 @@ h3,h4 {
   color: var(--secondary);
 }
 
+h5,h6 {
+  color: var(--primary);
+}
+
 .logo {
 	font-size: x-large;
   font-weight: bold;

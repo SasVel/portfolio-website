@@ -5,7 +5,7 @@
 {{ range $luckyPages }}{{ $urls = $urls | append .RelPermalink }}{{ end }}
 
 {{ range first 1 $luckyPages }}
-    <a class="centered" href="{{ .RelPermalink }}" data-pages="{{ $urls | jsonify }}" onclick="return lucky(this)"><h3>I'm Feeling Lucky!</h3></a>
+    <a class="feeling-lucky centered" href="{{ $.Site.BaseURL }}" data-pages="{{ $urls | jsonify }}" onclick="return lucky(this)"><h2>I'm Feeling Lucky!</h2></a>
 {{ end }}
 
 <script>

@@ -4,9 +4,8 @@
 <footer class="footer">
   <div class="footer__inner">
       <div class="copyright">
-        <span>{{ $.Site.Copyright | safeHTML }}</span>
-        <span>:: © {{ now.Year }} Powered by <a href="https://gohugo.io">Hugo</a></span>
-      	<span>&nbsp;::&nbsp;<a href="https://github.com/panr/hugo-theme-terminal" target="_blank">Theme</a> made by <a href="https://github.com/panr" target="_blank">panr</a></span>
+        <span>© {{ now.Year }} {{ $.Site.Copyright | safeHTML }}&nbsp;::&nbsp;</span>
+        <span><a href="https://chequered.ink/human-made-no-ai-logos/?utm_source=bluesky&utm_medium=jetpack_social"><img src="/img/human_made_mono_dark.png"></a></span>
       </div>
   </div>
 </footer>
