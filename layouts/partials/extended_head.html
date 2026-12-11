@@ -5,3 +5,11 @@ To add an extended head section, please create
 {{ if not hugo.IsServer }}
     <script defer src="https://analytics.open-domains.com/script.js" data-website-id="83e8353c-eabb-4546-9a5a-f093fe46bac1"></script>
 {{ end }}
+
+{{ if not (.OutputFormats.Get "RSS") }}
+  {{ with site.GetPage "/posts" }}
+    {{ with .OutputFormats.Get "RSS" }}
+      <link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">
+    {{ end }}
+  {{ end }}
+{{ end }}

@@ -1,0 +1,46 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} on {{ site.Title }}{{ end }}</title>
+    <link>{{ .Permalink }}</link>
+    <description>Fresh stuff from {{ site.Title }}</description>
+    <language>{{ site.Language.Lang }}</language>
+    {{- with site.Copyright }}<copyright>{{ . }}</copyright>{{ end }}
+    {{- with .OutputFormats.Get "RSS" }}
+    <atom:link href="{{ .Permalink }}" rel="self" type="application/rss+xml" />
+    {{- end }}
+
+    {{- $pages := .Pages }}
+    {{- if .IsHome }}
+      {{- $pages = where site.RegularPages "Type" "posts" }}
+    {{- else if .IsPage }}
+      {{- $pages = slice . }}
+    {{- end }}
+    {{- if not .IsPage }}
+      {{- $pages = $pages.ByDate.Reverse }}
+    {{- end }}
+    {{- with site.Config.Services.RSS.Limit }}
+      {{- if ge . 1 }}{{ $pages = $pages | first . }}{{ end }}
+    {{- end }}
+
+    {{- with $pages }}
+      {{- with index . 0 }}
+    <lastBuildDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</lastBuildDate>
+      {{- end }}
+    {{- end }}
+
+    {{- range $pages }}
+    <item>
+      <title>{{ .Title }}</title>
+      <link>{{ .Permalink }}</link>
+      <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
+      <guid isPermaLink="true">{{ .Permalink }}</guid>
+      {{- range .Params.tags }}<category>{{ . }}</category>{{ end }}
+      <description>{{ .Content | transform.XMLEscape | safeHTML }}</description>
+      <content:encoded>{{ .Content | transform.XMLEscape | safeHTML }}</content:encoded>
+    </item>
+    {{- end }}
+  </channel>
+</rss>

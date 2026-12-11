@@ -5,7 +5,8 @@
 .share-link {
   display: inline-block;
   margin: 0 0.5em 0.5em 0;
-  padding: 0.5em 1em;
+  padding: 0.5em 0.5em;
+  font-size: 1.2rem;
   border: 2px;
   border-color: var(--accent);
   border-style: solid;
@@ -26,3 +27,4 @@ a.share-x-twitter { color: var(--off-foreground); }
 a.share-itch-io { color: #c64b47; }
 a.share-mastodon { color: #6364FF; }
 a.share-github { color: var(--off-foreground); }
+a.share-rss { color: orange; }

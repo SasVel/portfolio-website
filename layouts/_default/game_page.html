@@ -1,0 +1,71 @@
+{{ define "main" }}
+{{- $gameLinks := default dict $.Site.Params.gameLink -}}
+{{- $gameTag := "" -}}
+{{- range .Params.tags -}}
+  {{- if and (not $gameTag) (index $gameLinks .) -}}
+    {{- $gameTag = . -}}
+  {{- end -}}
+{{- end -}}
+<article class="post">
+  <h1 class="post-title">
+    <a href="{{ .Permalink }}">{{ .Title | markdownify }}</a>
+  </h1>
+  <div class="post-meta">
+    {{- with .Params.Author -}}
+      <span class="post-author">{{ . }}</span>
+    {{- end -}}
+    {{ partial "share-buttons.html" . }}
+  </div>
+
+  {{ if .Params.tags }}
+    <span class="post-tags">
+      {{ range .Params.tags }}
+      #<a href="{{ (urlize (printf "tags/%s/" .)) | absLangURL }}">{{ . }}</a>&nbsp;
+      {{ end }}
+    </span>
+  {{ end }}
+  {{ partial "cover.html" . }}
+
+  {{ with .Description }}
+    <p class="description-text">{{ . | markdownify }}</p>
+  {{ end }}
+  {{ with $gameTag }}
+    {{ with index $gameLinks . }}
+      <div class="centered">
+        <a class="button wide" href="{{ . }}" target="_blank" rel="noopener noreferrer">Play Now!</a>
+      </div>
+    {{ end }}
+  {{ end }}
+
+  <hr>
+  <div class="post-content">
+    {{- with .Content -}}
+      <div>
+        {{ . | replaceRE "(<h[1-9] id=\"([^\"]+)\".+)(</h[1-9]+>)" `${1}<a href="#${2}" class="hanchor" ariaLabel="Anchor">#</a> ${3}` | safeHTML }}
+      </div>
+    {{- end -}}
+  </div>
+
+  {{ with $gameTag }}
+    <section class="game-posts">
+      <h2>Posts/Updates about {{ . }}</h2>
+      {{- $posts := where (where $.Site.RegularPages "Type" "posts") "Params.tags" "intersect" (slice .) -}}
+      {{- $posts = where $posts "Permalink" "!=" $.Permalink -}}
+      {{- $posts = sort $posts "Date" "desc" -}}
+      <ul>
+        {{- range $posts -}}
+          <li><a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a></li>
+        {{- end -}}
+      </ul>
+    </section>
+  {{ end }}
+
+  {{ if eq .Type $.Site.Params.contentTypeName }}
+    {{ partial "posts_pagination.html" . }}
+  {{ end }}
+
+  {{ if not (.Params.hideComments | default false) }}
+    {{ partial "comments.html" . }}
+  {{ end }}
+</article>
+{{ end }}

@@ -45,6 +45,10 @@ User-agent: Timpibot
 User-agent: VelenPublicWebCrawler
 User-agent: Webzio-Extended
 User-agent: YouBot
-Disallow: /
+{{ range hugo.Sites -}}
+{{ range .Pages -}}
+Disallow: {{ .RelPermalink }}
+{{ end -}}
+{{ end }}
 
 Content-Signal: ai-train=no, search=yes, ai-input=no

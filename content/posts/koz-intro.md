@@ -3,7 +3,6 @@ title = "This is Koz!"
 date = "2026-10-30T08:53:38+02:00"
 dateFormat = "02-01-2006" 
 cover = "img/koz/koz_cover.png"
-layout = "game_page"
 tags = ["game-dev", "koz"]
 keywords = ["", ""]
 description = "Intro to the project and the journey it went through."

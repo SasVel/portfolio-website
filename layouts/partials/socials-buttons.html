@@ -1,4 +1,13 @@
 <!-- Bluesky Profile Button -->
+<a class="share-link share-rss"
+  onclick="openLink('{{ .Permalink }}/posts/index.xml')"
+  target="_blank"
+  rel="noopener"
+  aria-label="Profile on Bluesky">
+  <i class="fa-solid fa-square-rss"></i>
+</a>
+
+<!-- Bluesky Profile Button -->
 <a class="share-link share-bluesky"
   onclick="openLink('{{ .Site.Params.Socials.blueskyLink }}')"
   target="_blank"

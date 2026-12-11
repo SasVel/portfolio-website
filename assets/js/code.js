@@ -37,3 +37,19 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 });
 
+window.addEventListener('scroll', function () {
+  const article = document.querySelector('.post-content');
+  const progressBar = document.getElementById('reading-progress');
+  if (!article || !progressBar) return;
+
+  const articleTop = article.getBoundingClientRect().top + window.scrollY;
+  const articleHeight = article.offsetHeight;
+  const scrollTop = window.scrollY;
+  const windowHeight = window.innerHeight;
+
+  const progress = Math.min(100, Math.max(0,
+    ((scrollTop - articleTop + windowHeight) / articleHeight) * 100
+  ));
+
+  progressBar.style.width = progress + '%';
+});
